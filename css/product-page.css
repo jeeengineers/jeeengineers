@@ -220,6 +220,10 @@
     aspect-ratio: 1200 / 630;
 }
 
+.jee-product-page .showcase-img-2880 {
+    aspect-ratio: 1200 / 630;
+}
+
 .jee-product-page .showcase-meta-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -419,6 +423,37 @@
 
 .jee-product-page .power-bar-3780-feeder {
     width: 2.8%;
+    background: #94A3B8;
+}
+
+/* JEE-2880 Power Breakdown Bars (Itemized Motors: 49.5 HP) */
+.jee-product-page .power-bar-2880-mixer {
+    width: 40.4%;
+    background: linear-gradient(90deg, #0284C7, #2563EB);
+}
+
+.jee-product-page .power-bar-2880-hydraulic {
+    width: 30.3%;
+    background: linear-gradient(90deg, #0EA5E9, #0284C7);
+}
+
+.jee-product-page .power-bar-2880-stacker {
+    width: 12.1%;
+    background: linear-gradient(90deg, #0D9488, #14B8A6);
+}
+
+.jee-product-page .power-bar-2880-vibrator {
+    width: 10.1%;
+    background: linear-gradient(90deg, #7C3AED, #6366F1);
+}
+
+.jee-product-page .power-bar-2880-conveyor {
+    width: 4.0%;
+    background: #64748B;
+}
+
+.jee-product-page .power-bar-2880-feeder {
+    width: 3.0%;
     background: #94A3B8;
 }
 

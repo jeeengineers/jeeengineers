@@ -1,7 +1,13 @@
 /**
- * Interactive Production & Profitability Estimator for JEE-4860 & JEE-3780 Product Pages
+ * Interactive Production & Profitability Estimator for JEE-4860, JEE-3780 & JEE-2880 Product Pages
  * ES2022+ | Zero inline handlers | Indian locale formatting
  */
+
+const MACHINE_SHIFT_HOURS = {
+  'jee-4860': 8,
+  'jee-3780': 8,
+  'jee-2880': 7.5,
+};
 
 const MACHINE_PRESETS = {
   'jee-4860': {
@@ -161,6 +167,93 @@ const MACHINE_PRESETS = {
       costDefault: 29.0,
     },
   },
+  'jee-2880': {
+    brick9: {
+      label: 'Fly Ash Bricks (230×110×75 mm)',
+      unit: 'Bricks',
+      perHour: 2880,
+      min: 6000,
+      max: 25000,
+      step: 400,
+      defaultQty: 21600,
+      sellMin: 4.0,
+      sellMax: 9.0,
+      sellStep: 0.25,
+      sellDefault: 5.5,
+      costMin: 2.5,
+      costMax: 6.0,
+      costStep: 0.1,
+      costDefault: 3.6,
+    },
+    brick10: {
+      label: 'Fly Ash Bricks (250×125×75 mm)',
+      unit: 'Bricks',
+      perHour: 2520,
+      min: 5000,
+      max: 22000,
+      step: 400,
+      defaultQty: 18900,
+      sellMin: 5.0,
+      sellMax: 12.0,
+      sellStep: 0.25,
+      sellDefault: 7.0,
+      costMin: 3.0,
+      costMax: 8.0,
+      costStep: 0.1,
+      costDefault: 4.5,
+    },
+    paver: {
+      label: 'Zig Zag Paver Block (225×112.5×80 mm)',
+      unit: 'Pavers',
+      perHour: 2160,
+      min: 4000,
+      max: 20000,
+      step: 400,
+      defaultQty: 16200,
+      sellMin: 12.0,
+      sellMax: 28.0,
+      sellStep: 0.5,
+      sellDefault: 18.0,
+      costMin: 8.0,
+      costMax: 20.0,
+      costStep: 0.5,
+      costDefault: 12.5,
+    },
+    solidBlock: {
+      label: 'Solid Concrete Block (400×200×200 mm)',
+      unit: 'Blocks',
+      perHour: 720,
+      min: 1600,
+      max: 7000,
+      step: 200,
+      defaultQty: 5400,
+      sellMin: 32.0,
+      sellMax: 70.0,
+      sellStep: 1.0,
+      sellDefault: 46.0,
+      costMin: 20.0,
+      costMax: 50.0,
+      costStep: 1.0,
+      costDefault: 32.0,
+    },
+    hollowBlock: {
+      label: 'Hollow Concrete Block (400×200×200 mm)',
+      unit: 'Blocks',
+      perHour: 720,
+      min: 1600,
+      max: 7000,
+      step: 200,
+      defaultQty: 5400,
+      sellMin: 30.0,
+      sellMax: 65.0,
+      sellStep: 1.0,
+      sellDefault: 42.0,
+      costMin: 18.0,
+      costMax: 46.0,
+      costStep: 1.0,
+      costDefault: 29.0,
+    },
+  },
 };
 
 const inrFormatter = new Intl.NumberFormat('en-IN', {
@@ -186,6 +279,7 @@ function initProductPage() {
 
   const machineKey = document.body?.dataset?.machine || 'jee-4860';
   const PRESETS = MACHINE_PRESETS[machineKey] || MACHINE_PRESETS['jee-4860'];
+  const shiftHours = MACHINE_SHIFT_HOURS[machineKey] || 8;
 
   const qtyInput = document.getElementById('roiShiftOutput');
   const sellInput = document.getElementById('roiSellingPrice');
@@ -276,7 +370,7 @@ function initProductPage() {
     if (sellLabelEl) sellLabelEl.textContent = `Est. Selling Price per Unit (₹)`;
     if (costLabelEl) costLabelEl.textContent = `Est. Production Cost per Unit (₹)`;
     if (presetNoteEl) {
-      presetNoteEl.textContent = `Reference rated output: ${inrFormatter.format(preset.perHour)} ${preset.unit.toLowerCase()}/hr (${inrFormatter.format(preset.perHour * 8)} per 8-hr shift).`;
+      presetNoteEl.textContent = `Reference rated output: ${inrFormatter.format(preset.perHour)} ${preset.unit.toLowerCase()}/hr (${inrFormatter.format(Math.round(preset.perHour * shiftHours))} per ${shiftHours}-hr rated shift).`;
     }
 
     presetButtons.forEach((btn) => {
