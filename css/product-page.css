@@ -228,6 +228,10 @@
     aspect-ratio: 1200 / 630;
 }
 
+.jee-product-page .showcase-img-2160 {
+    aspect-ratio: 1200 / 630;
+}
+
 .jee-product-page .showcase-meta-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -458,6 +462,32 @@
 
 .jee-product-page .power-bar-2880-feeder {
     width: 3.0%;
+    background: #94A3B8;
+}
+
+/* JEE-2160 Power Breakdown Bars (Total: 39 HP) */
+.jee-product-page .power-bar-2160-mixer {
+    width: 38.5%;
+    background: linear-gradient(90deg, #0284C7, #2563EB);
+}
+
+.jee-product-page .power-bar-2160-hydraulic {
+    width: 38.5%;
+    background: linear-gradient(90deg, #0EA5E9, #0284C7);
+}
+
+.jee-product-page .power-bar-2160-vibrator {
+    width: 12.8%;
+    background: linear-gradient(90deg, #7C3AED, #6366F1);
+}
+
+.jee-product-page .power-bar-2160-conveyor {
+    width: 5.1%;
+    background: #64748B;
+}
+
+.jee-product-page .power-bar-2160-feeder {
+    width: 5.1%;
     background: #94A3B8;
 }
 
