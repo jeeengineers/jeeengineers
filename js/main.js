@@ -60,12 +60,64 @@
         }
     }, { passive: true });
 
-    // Facts counter
-    if ($.fn.counterUp) {
-        $('[data-toggle="counter-up"]').counterUp({
-            delay: 10,
-            time: 2000
-        });
+    // Facts counter (reliable native IntersectionObserver + rAF animation)
+    var counterEls = document.querySelectorAll('[data-toggle="counter-up"]');
+    if (counterEls.length > 0) {
+        var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var animateCounter = function (el) {
+            if (el.dataset.counted === 'true') return;
+            el.dataset.counted = 'true';
+            var raw = (el.dataset.target || el.textContent || '').trim();
+            var hasComma = /,/.test(raw);
+            var clean = raw.replace(/,/g, '');
+            var target = parseFloat(clean);
+            if (!isFinite(target)) return;
+            var decimals = (clean.split('.')[1] || '').length;
+            var formatVal = function (val) {
+                var formatted = val.toFixed(decimals);
+                if (hasComma) {
+                    var parts = formatted.split('.');
+                    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+                    formatted = parts.join('.');
+                }
+                return formatted;
+            };
+            if (prefersReducedMotion) {
+                el.textContent = formatVal(target);
+                return;
+            }
+            var duration = 1500;
+            var startTime = null;
+            var step = function (ts) {
+                if (!startTime) startTime = ts;
+                var progress = Math.min((ts - startTime) / duration, 1);
+                var eased = 1 - Math.pow(1 - progress, 3);
+                el.textContent = formatVal(target * eased);
+                if (progress < 1) {
+                    requestAnimationFrame(step);
+                } else {
+                    el.textContent = formatVal(target);
+                }
+            };
+            requestAnimationFrame(step);
+        };
+        if ('IntersectionObserver' in window) {
+            var observer = new IntersectionObserver(function (entries, obs) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        animateCounter(entry.target);
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.2 });
+            counterEls.forEach(function (el) {
+                var raw = (el.textContent || '').trim();
+                if (raw) el.dataset.target = raw;
+                observer.observe(el);
+            });
+        } else {
+            counterEls.forEach(animateCounter);
+        }
     }
     
     // Back to top click handler

@@ -1509,3 +1509,90 @@ li {
         font-size: 0.8rem;
     }
 }
+
+/* Bootstrap v5.0.0 compatibility utilities used across site */
+.rounded-4 {
+    border-radius: 1rem !important;
+}
+
+.fw-semibold {
+    font-weight: 600 !important;
+}
+
+.fw-medium {
+    font-weight: 500 !important;
+}
+
+/* Products Catalog Filter Pills */
+.products-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+}
+
+.products-filter-btn {
+    border-radius: 50rem;
+    padding: 0.45rem 1.15rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.products-filter-btn.is-active {
+    background: linear-gradient(135deg, #0284C7 0%, #2563EB 100%) !important;
+    border-color: transparent !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 6px 16px -4px rgba(2, 132, 199, 0.35);
+}
+
+.catalog-product-card[hidden] {
+    display: none !important;
+}
+
+/* Legacy Model Switcher Bar on older product pages */
+.legacy-model-switcher {
+    background: #FFFFFF;
+    border: 1px solid rgba(226, 232, 240, 0.95);
+    border-radius: 18px;
+    padding: 1.25rem 1.5rem;
+    box-shadow: 0 8px 24px -10px rgba(15, 23, 42, 0.08);
+}
+
+.legacy-model-switcher-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+@media (min-width: 992px) {
+    .legacy-model-switcher-links {
+        justify-content: flex-start;
+    }
+}
+
+.legacy-model-switcher-links .btn {
+    font-size: 0.82rem;
+    padding: 0.38rem 0.9rem;
+}
+
+/* Contextual Recommended Machines strip inside blog/guides */
+.guide-machines-box {
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.05) 0%, rgba(37, 99, 235, 0.04) 100%);
+    border: 1px solid rgba(2, 132, 199, 0.2);
+    border-left: 4px solid #0284C7;
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+.guide-machines-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+}
+
+.guide-machines-links a {
+    font-size: 0.85rem;
+    font-weight: 600;
+}

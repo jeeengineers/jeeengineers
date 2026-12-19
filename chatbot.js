@@ -62,8 +62,9 @@ document.addEventListener('DOMContentLoaded', function () {
         "advantages": "Advantages of fly ash bricks include: 1) Eco-friendly as they use industrial waste, 2) Higher strength and durability, 3) Better insulation properties, 4) Uniform size and shape, 5) Cost-effective production.",
 
         // Products
-        "products": "Jee Engineers offers a range of brick making machines and equipment including fly ash brick making machines, pan mixers, conveyor systems, and more. Would you like specific information about any of these products?",
-        "price": "The price of our brick making machines depends on the model, capacity, and specific requirements. For detailed pricing information, please contact our sales team at +91 9327491268 or send an email to jeeengineers@gmail.com.",
+        "products": "Jee Engineers offers our German-technology JEE series spanning 4,500 to 38,880 bricks/shift: JEE-430 (7.5 HP semi-auto 2-in-1), JEE-960 (18 HP, Delta PLC), JEE-1800 (36 HP, 150 MT, auto stacker), JEE-2160 (39 HP, 180 MT), JEE-2700 & JEE-2880 (21,600/shift, 200 MT, auto stacker), JEE-3780 (30,240/shift, 53.5 HP), and flagship JEE-4860 (38,880/shift, 79.5 HP). Which capacity fits your plant?",
+        "machine types": "Our lineup covers: 1) Semi-Auto 2-in-1: JEE-430 (4,500/shift, 7.5 HP), 2) Compact Automatic: JEE-960 (7,600/shift, Delta PLC), JEE-1800 (14,400/shift, auto stacker), JEE-2160 (17,280/shift), 3) High-Capacity 4-in-1: JEE-2700 & JEE-2880 (21,600/shift), JEE-3780 (30,240/shift), and JEE-4860 (38,880/shift).",
+        "price": "The price of our brick making machines depends on the model (JEE-430 through JEE-4860), moulds, and plant options. For detailed pricing information, please contact our sales team at +91 9327491268 or email jeeengineers@gmail.com.",
 
         // Greetings
         "greeting": "Hello! I'm your Jee Engineers assistant. How can I help you with brick making machines today?"
@@ -90,7 +91,11 @@ document.addEventListener('DOMContentLoaded', function () {
             { title: "What is Fly Ash Bricks", url: "what-is-fly-ash-bricks" }
         ],
         "products": [
-            { title: "Products", url: "products" },
+            { title: "All Products & Comparison Matrix", url: "products" },
+            { title: "JEE-4860 Flagship (38,880/Shift)", url: "fully-automatic-fly-ash-brick-machine-jee-4860" },
+            { title: "JEE-1800 Auto Stacker (14,400/Shift)", url: "fully-automatic-fly-ash-brick-machine-jee-1800" },
+            { title: "JEE-960 Starter Auto (7,600/Shift)", url: "fully-automatic-fly-ash-brick-machine-jee-960" },
+            { title: "JEE-430 Semi-Auto 2-in-1 (4,500/Shift)", url: "semi-automatic-fly-ash-brick-machine-jee-430" },
             { title: "Fly Ash Brick Machine Working Principle", url: "fly-ash-bricks-machine-making-principle" }
         ],
         "contact": [

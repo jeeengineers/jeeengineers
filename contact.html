@@ -249,12 +249,12 @@
   <meta name="theme-color" content="#0d47a1" />
 
   <link rel="preload" href="css/bootstrap.min.css" as="style" />
-  <link rel="preload" href="css/style.css" as="style" />
+  <link rel="preload" href="css/style.css?v=20261219g" as="style" />
   <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/fonts/bootstrap-icons.woff2"
     as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/webfonts/fa-solid-900.woff2"
     as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="js/main.js" as="script" />
+  <link rel="preload" href="js/main.js?v=20261219h" as="script" />
 
   <!-- Google Web Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -294,7 +294,7 @@
   </noscript>
 
   <!-- Template Stylesheet -->
-  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/style.css?v=20261219g" rel="stylesheet" />
   <!-- Search Stylesheet -->
   <link href="css/search.css" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript>
@@ -598,9 +598,17 @@
                   <div class="form-floating">
                     <select class="form-select rounded-3" id="machineType" name="machineType">
                       <option value="" selected disabled>Select Machine Type</option>
-                      <option value="Automatic">Automatic Fly Ash Brick Machine (JEE 4HV)</option>
-                      <option value="Semi-Automatic">Semi-Automatic Brick Machine (JEE 4HVS)</option>
-                      <option value="Block Machine">Concrete Block & Paver Machine (JEE 6HV)</option>
+                      <option value="JEE-430 Semi-Automatic 2-in-1 (3 Bricks)">JEE-430 Semi-Auto 2-in-1 (4,500/Shift &middot; 7.5 HP)</option>
+                      <option value="JEE-960 Fully Automatic 4-in-1 (4 Bricks)">JEE-960 Fully Auto (7,600/Shift &middot; 18 HP)</option>
+                      <option value="JEE-1800 Fully Automatic 4-in-1 (10 Bricks)">JEE-1800 Fully Auto + Stacker (14,400/Shift &middot; 36 HP)</option>
+                      <option value="JEE-2160 Fully Automatic 4-in-1 (12 Bricks)">JEE-2160 Fully Auto (17,280/Shift &middot; 39 HP)</option>
+                      <option value="JEE-2700 Fully Automatic 4-in-1 (15 Bricks)">JEE-2700 Fully Auto + Stacker (21,600/Shift &middot; 55.5 HP)</option>
+                      <option value="JEE-2880 Fully Automatic 4-in-1 (16 Bricks)">JEE-2880 Fully Auto + Stacker (21,600/Shift &middot; 55.5 HP)</option>
+                      <option value="JEE-3780 Fully Automatic 4-in-1 (21 Bricks)">JEE-3780 Fully Auto (30,240/Shift &middot; 53.5 HP)</option>
+                      <option value="JEE-4860 Fully Automatic 4-in-1 (27 Bricks)">JEE-4860 Flagship + Stacker (38,880/Shift &middot; 79.5 HP)</option>
+                      <option value="JEE 4HVS (Legacy Semi-Auto)">JEE 4HVS Semi-Automatic (Legacy)</option>
+                      <option value="JEE 4HV (Legacy Automatic)">JEE 4HV Automatic (Legacy)</option>
+                      <option value="JEE 6HV (Legacy Block Machine)">JEE 6HV Concrete Block &amp; Paver (Legacy)</option>
                       <option value="Customized">Customized Turnkey Plant Solution</option>
                     </select>
                     <label for="machineType" class="text-secondary">Machine Model</label>
@@ -610,10 +618,12 @@
                   <div class="form-floating">
                     <select class="form-select rounded-3" id="bricksCapacity" name="bricksCapacity">
                       <option value="" selected disabled>Select Capacity Target</option>
-                      <option value="2000">2,000 Bricks/Day (Starter)</option>
-                      <option value="5000">5,000 – 7,000 Bricks/Day</option>
-                      <option value="10000">10,000+ Bricks/Day (Commercial)</option>
-                      <option value="20000">20,000+ Bricks/Day (Industrial)</option>
+                      <option value="4500">4,500 Bricks/Shift (JEE-430 Starter)</option>
+                      <option value="7600">7,600 Bricks/Shift (JEE-960 Automatic)</option>
+                      <option value="14400">14,400–17,280 Bricks/Shift (JEE-1800 / JEE-2160)</option>
+                      <option value="21600">21,600 Bricks/Shift (JEE-2700 / JEE-2880)</option>
+                      <option value="30240">30,240–38,880 Bricks/Shift (JEE-3780 / JEE-4860)</option>
+                      <option value="custom">Custom Capacity / Turnkey Plant</option>
                     </select>
                     <label for="bricksCapacity" class="text-secondary">Production Capacity</label>
                   </div>
@@ -1050,7 +1060,7 @@
   <script src="lib/wow/wow.min.js" defer></script>
   <script src="lib/easing/easing.min.js" defer></script>
   <script src="lib/waypoints/waypoints.min.js" defer></script>
-  <script src="lib/counterup/counterup.min.js" defer></script>
+  <script src="lib/counterup/counterup.min.js?v=20261219h" defer></script>
   <script src="lib/owlcarousel/owl.carousel.min.js" defer></script>
 
   <script>
@@ -1091,7 +1101,7 @@
   </script>
 
   <!-- Template Javascript -->
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=20261219h" defer></script>
   <!-- Search Javascript -->
   <script src="js/search.js" defer></script>
   <!-- Contact Form Resend Handler -->

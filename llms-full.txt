@@ -18,29 +18,22 @@ Our machinery enables entrepreneurs and construction enterprises to produce high
 
 ## 2. Product Portfolio & Machinery Lineup
 
-### 2.1 Manual & Semi-Automatic Fly Ash Brick Machines
-- **Target User**: Small-scale enterprises, start-ups, and regional building material suppliers.
-- **Features**: Sturdy structural design, manual or semi-automated feeder and ejection mechanism, cost-effective initial investment.
-- **Productivity**: 1,000 to 4,000 bricks per 8-hour shift.
-- **Power Requirement**: 7.5 HP to 15 HP depending on model.
+### 2.1 Semi-Automatic 2-in-1 Fly Ash Brick & Paver Machine
+- **JEE-430** (`https://jeeengineers.com/semi-automatic-fly-ash-brick-machine-jee-430`): German-technology 2-in-1 semi-automatic press, 3 bricks per operation, 4,500 bricks/shift (9×4×3 inch), 3,500 bricks/shift (9×6×3 inch), or 3,500 zigzag pavers/shift. 80–100 ton max pressure, 7.5 HP power load, 275 Ltrs. 68-grade hydraulic oil tank, 4 unskilled + 1 skilled crew.
 
-### 2.2 Hydraulic Press Fly Ash Brick Machines
-- **Target User**: Medium to large production plants requiring high compressive strength.
-- **Technology**: High-tonnage hydraulic compression (30 to 100+ tons) ensuring uniform compaction, sharp edges, and zero thermal cracking.
-- **Productivity**: 4,000 to 10,000 bricks per shift.
-- **Benefits**: Superior density, precise brick dimensions, consistent quality output.
+### 2.2 Compact & Mid-Capacity Fully Automatic 4-in-1 Plants
+- **JEE-960** (`https://jeeengineers.com/fully-automatic-fly-ash-brick-machine-jee-960`): 4 bricks/stroke, 960/hr, 7,600 rated per shift (9×4×3 and 10×5×3 inch bricks), 80 MT max press, 18 HP power rating, Delta PLC, automatic 12×24×0.75 inch pallet feeding, DMH 24V DC valves, 7D plunger pump, YUKEN vane pump, 350 Ltr. water-cooled oil tank.
+- **JEE-1800** (`https://jeeengineers.com/fully-automatic-fly-ash-brick-machine-jee-1800`): 10 bricks/stroke, 1,800/hr, 14,400 per 8-hr shift, 150 MT max press, 36 HP / 27 kW (includes built-in 6 HP auto stacker), 30×24×1 inch pallet, PLC touch screen (HMI), 400 Ltr. water-cooled tank, 16×8×8 inch solid & hollow blocks.
+- **JEE-2160** (`https://jeeengineers.com/fully-automatic-fly-ash-brick-machine-jee-2160`): 12 bricks/stroke, 2,160/hr, 17,280 per 8-hr shift, 180 MT max press, 39 HP / 29.25 kW, 36×24×1 inch pallet, PLC touch screen (HMI), 450 Ltr. water-cooled tank, 16×8×8 inch solid & hollow blocks.
 
-### 2.3 Fully Automatic Fly Ash Brick Plants
-- **Target User**: Commercial manufacturers and high-volume industrial projects.
-- **Components**:
-  - Programmable Logic Controller (PLC) touch-screen panel for automated operations.
-  - Automatic batching and pan mixer system (300 kg to 1000 kg capacity).
-  - Hydraulic pressing station with automatic feeder box.
-  - Automatic stacker system and pallet conveyor.
-- **Productivity**: 10,000 to 25,000+ bricks per 8-hour shift.
+### 2.3 High-Capacity Fully Automatic 4-in-1 Plants
+- **JEE-2700** (`https://jeeengineers.com/fully-automatic-fly-ash-brick-machine-jee-2700`): 15 bricks/stroke, 2,700/hr, 21,600 per 8-hr shift, 200 MT max press, 55.5 HP / 42 kW (incl. 6 HP auto stacker), 35×35×1 inch pallet, PLC HMI, 500 Ltr. water-cooled tank.
+- **JEE-2880** (`https://jeeengineers.com/fully-automatic-fly-ash-brick-machine-jee-2880`): 16 bricks/stroke, 21,600 bricks/shift, 200 MT max press, 55.5 HP / 42 kW (incl. 6 HP auto stacker), 35×35×1 inch pallet, PLC HMI, 500 Ltr. water-cooled tank.
+- **JEE-3780** (`https://jeeengineers.com/fully-automatic-fly-ash-brick-machine-jee-3780`): 21 bricks/stroke, 30,240 bricks/shift, 200 MT max press, 53.5 HP / 40.12 kW, 42×35×1 inch pallet, PLC HMI, 550 Ltr. water-cooled tank.
+- **JEE-4860** (`https://jeeengineers.com/fully-automatic-fly-ash-brick-machine-jee-4860`): Flagship 27 bricks/stroke, 38,880 bricks/shift, 200 MT max press, 79.5 HP / 60 kW, auto batching, dual pan mixers, built-in 6 HP auto stacker, 42×35×1 inch pallet, PLC HMI, 550 Ltr. water-cooled tank.
 
-### 2.4 Paver Block & Concrete Block Machinery
-- Interchangeable custom moulds for manufacturing interlocking pavers, zig-zag blocks, I-shape pavers, solid concrete blocks, and hollow blocks.
+### 2.4 Legacy Hydraulic Series & Custom Moulds
+- **JEE 4HVS** (`https://jeeengineers.com/fly-ash-bricks-machine`), **JEE 4HV** (`https://jeeengineers.com/fly-ash-bricks-machine2`), **JEE 6HV** (`https://jeeengineers.com/fly-ash-bricks-machine-3`), plus custom interlocking pavers, zig-zag blocks, solid blocks, and hollow concrete block moulds (`https://jeeengineers.com/custom-mould-options`).
 
 ---
 
