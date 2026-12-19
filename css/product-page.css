@@ -537,7 +537,8 @@
     color: #0F172A;
     font-size: 0.85rem;
     font-weight: 700;
-    border-bottom: 2px solid rgba(2, 132, 199, 0.22);
+    border-bottom: 2px solid rgba(2, 132, 199, 0.22) !important;
+    vertical-align: middle;
 }
 
 .jee-product-page .comparison-table .comparison-highlight-col {
@@ -548,6 +549,28 @@
     background: linear-gradient(135deg, #0284C7 0%, #2563EB 100%);
     color: #FFFFFF !important;
     -webkit-text-fill-color: #FFFFFF !important;
+    border-bottom-color: #0284C7;
+}
+
+.jee-product-page .comparison-table thead .comparison-highlight-col span {
+    color: rgba(255, 255, 255, 0.92) !important;
+    -webkit-text-fill-color: rgba(255, 255, 255, 0.92) !important;
+}
+
+/* Prevent global .text-primary gradient text-clip from making table cell text invisible */
+.jee-product-page td.text-primary,
+.jee-product-page th.text-primary {
+    background: transparent !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+    -webkit-text-fill-color: #0369A1 !important;
+    color: #0369A1 !important;
+}
+
+.jee-product-page .comparison-table td.comparison-highlight-col.text-primary {
+    background: rgba(2, 132, 199, 0.06) !important;
+    color: #0369A1 !important;
+    -webkit-text-fill-color: #0369A1 !important;
 }
 
 /* Scope of Supply & Plant Readiness Lists */

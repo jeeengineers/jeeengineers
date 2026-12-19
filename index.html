@@ -676,12 +676,11 @@
   <!-- Interactive ROI & Production Calculator Start -->
   <section class="container-fluid py-5" id="roi-calculator">
     <div class="container py-2">
-      <div class="card p-4 p-md-5 border-0 rounded-4 shadow-lg"
-        style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(20px); border: 1px solid rgba(226, 232, 240, 0.9) !important; border-radius: 28px !important;">
+      <div class="card p-3 p-sm-4 p-md-5 border-0 rounded-4 shadow-lg roi-outer-card">
 
         <div class="text-center max-width-700 mx-auto mb-4">
-          <div class="btn btn-sm border rounded-pill text-primary px-3 mb-2">Raw Material Mix & ROI Calculator</div>
-          <h2 class="text-dark mb-2">Calculate Your Exact Brick Cost & Monthly Profit</h2>
+          <div class="btn btn-sm border rounded-pill text-primary px-3 mb-2">Raw Material Mix &amp; ROI Calculator</div>
+          <h2 class="text-dark mb-2">Calculate Your Exact Brick Cost &amp; Monthly Profit</h2>
           <p class="text-secondary small">Customized for your plant capacity (starting from 2,000 bricks/day) and your
             regional raw material purchase prices.</p>
         </div>
@@ -691,25 +690,24 @@
           <div class="col-lg-7">
 
             <!-- Slider 1: Bricks per Day (Starts from 2,000 Bricks) -->
-            <div class="p-3 rounded-3 mb-4"
-              style="background: rgba(2, 132, 199, 0.05); border: 1px solid rgba(2, 132, 199, 0.15);">
-              <div class="d-flex justify-content-between align-items-center mb-2">
+            <div class="p-3 rounded-3 mb-4 roi-slider-box">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                 <label for="bricksRange" class="fw-bold text-dark mb-0"><i
-                    class="fas fa-industry text-primary me-2"></i> Daily Production Target:</label>
+                    class="fas fa-industry text-primary me-2" aria-hidden="true"></i> Daily Production Target:</label>
                 <span class="badge bg-primary px-3 py-2 fs-6 rounded-pill" id="bricksDisplay">10,000 Bricks / Day</span>
               </div>
               <input type="range" class="form-range" id="bricksRange" min="2000" max="50000" step="1000" value="10000"
                 oninput="calculateROI()">
-              <div class="d-flex justify-content-between text-secondary small fw-medium">
-                <span>2,000 (Starter Plant)</span>
+              <div class="d-flex justify-content-between text-secondary fw-medium roi-slider-ticks">
+                <span>2,000<span class="d-none d-sm-inline"> (Starter Plant)</span></span>
                 <span>25,000</span>
-                <span>50,000 Bricks/Day</span>
+                <span>50,000<span class="d-none d-sm-inline"> Bricks/Day</span></span>
               </div>
             </div>
 
             <!-- Working Days & Selling Price Controls -->
             <div class="row g-3 mb-4">
-              <div class="col-sm-6">
+              <div class="col-12 col-sm-6">
                 <label for="daysSelect" class="form-label fw-bold text-dark small">Monthly Working Days:</label>
                 <select class="form-select rounded-3 border-secondary-subtle" id="daysSelect" onchange="calculateROI()" aria-label="Select Working Days per Month">
                   <option value="25" selected>25 Days / Month</option>
@@ -717,39 +715,38 @@
                   <option value="30">30 Days (Continuous)</option>
                 </select>
               </div>
-              <div class="col-sm-6">
+              <div class="col-12 col-sm-6">
                 <label for="sellingPriceInput" class="form-label fw-bold text-dark small">Selling Price per Brick
                   (₹):</label>
                 <div class="input-group">
                   <span class="input-group-text bg-light text-dark">₹</span>
-                  <input type="number" class="form-input form-control rounded-end" id="sellingPriceInput" value="5.50"
+                  <input type="number" class="form-control rounded-end" id="sellingPriceInput" value="5.50"
                     step="0.10" min="3.00" max="10.00" oninput="calculateROI()" aria-label="Selling Price per Brick">
                 </div>
               </div>
             </div>
 
-            <!-- Accordion / Section for Raw Material Mix Ratios & Unit Costs -->
-            <div class="border rounded-3 p-3" style="background: #FFFFFF;">
-              <h3 class="h6 text-dark fw-bold mb-3 d-flex align-items-center justify-content-between">
-                <span><i class="fas fa-flask text-primary me-2" aria-hidden="true"></i> Customize Mix Ratios & Prices</span>
+            <!-- Raw Material Mix Ratios & Unit Costs -->
+            <div class="border rounded-3 p-3 roi-mix-box">
+              <h3 class="h6 text-dark fw-bold mb-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+                <span><i class="fas fa-flask text-primary me-2" aria-hidden="true"></i> Customize Mix Ratios &amp; Prices</span>
                 <span class="badge bg-light text-primary border small">Interactive</span>
               </h3>
 
               <!-- Material 1: Fly Ash -->
-              <div class="row g-2 align-items-center mb-2 pb-2 border-bottom">
-                <div class="col-4">
+              <div class="row g-2 align-items-center mb-3 pb-3 border-bottom roi-mix-row">
+                <div class="col-12 col-sm-4">
                   <label for="flyAshRatio" class="small fw-bold text-dark mb-0">Fly Ash</label>
                 </div>
-                <div class="col-4">
+                <div class="col-5 col-sm-3">
                   <div class="input-group input-group-sm">
                     <input type="number" class="form-control" id="flyAshRatio" value="60" min="40" max="80"
                       oninput="calculateROI()" aria-label="Fly Ash Mix Ratio Percentage">
                     <span class="input-group-text">%</span>
                   </div>
                 </div>
-                <div class="col-4">
+                <div class="col-7 col-sm-5">
                   <div class="input-group input-group-sm">
-                    <label for="flyAshPrice" class="visually-hidden">Fly Ash Price per Ton</label>
                     <span class="input-group-text">₹</span>
                     <input type="number" class="form-control" id="flyAshPrice" value="600" step="50"
                       oninput="calculateROI()" placeholder="Price/Ton" aria-label="Fly Ash Purchase Price per Ton">
@@ -759,20 +756,19 @@
               </div>
 
               <!-- Material 2: Cement / Lime -->
-              <div class="row g-2 align-items-center mb-2 pb-2 border-bottom">
-                <div class="col-4">
+              <div class="row g-2 align-items-center mb-3 pb-3 border-bottom roi-mix-row">
+                <div class="col-12 col-sm-4">
                   <label for="cementRatio" class="small fw-bold text-dark mb-0">Cement / Lime</label>
                 </div>
-                <div class="col-4">
+                <div class="col-5 col-sm-3">
                   <div class="input-group input-group-sm">
                     <input type="number" class="form-control" id="cementRatio" value="10" min="5" max="20"
                       oninput="calculateROI()" aria-label="Cement Lime Mix Ratio Percentage">
                     <span class="input-group-text">%</span>
                   </div>
                 </div>
-                <div class="col-4">
+                <div class="col-7 col-sm-5">
                   <div class="input-group input-group-sm">
-                    <label for="cementPrice" class="visually-hidden">Cement Price per Bag</label>
                     <span class="input-group-text">₹</span>
                     <input type="number" class="form-control" id="cementPrice" value="350" step="10"
                       oninput="calculateROI()" placeholder="Price/Bag" aria-label="Cement Lime Purchase Price per Bag">
@@ -782,20 +778,19 @@
               </div>
 
               <!-- Material 3: Stone Dust / Sand -->
-              <div class="row g-2 align-items-center mb-2 pb-2 border-bottom">
-                <div class="col-4">
+              <div class="row g-2 align-items-center mb-3 pb-3 border-bottom roi-mix-row">
+                <div class="col-12 col-sm-4">
                   <label for="sandRatio" class="small fw-bold text-dark mb-0">Stone Dust / Sand</label>
                 </div>
-                <div class="col-4">
+                <div class="col-5 col-sm-3">
                   <div class="input-group input-group-sm">
                     <input type="number" class="form-control" id="sandRatio" value="30" min="10" max="50"
                       oninput="calculateROI()" aria-label="Stone Dust Sand Mix Ratio Percentage">
                     <span class="input-group-text">%</span>
                   </div>
                 </div>
-                <div class="col-4">
+                <div class="col-7 col-sm-5">
                   <div class="input-group input-group-sm">
-                    <label for="sandPrice" class="visually-hidden">Stone Dust Sand Price per Ton</label>
                     <span class="input-group-text">₹</span>
                     <input type="number" class="form-control" id="sandPrice" value="450" step="50"
                       oninput="calculateROI()" placeholder="Price/Ton" aria-label="Stone Dust Sand Purchase Price per Ton">
@@ -805,14 +800,13 @@
               </div>
 
               <!-- Material 4: Labor & Power Overhead -->
-              <div class="row g-2 align-items-center">
-                <div class="col-8">
-                  <label for="overheadCost" class="small text-secondary mb-0"><i class="fas fa-bolt me-1"></i> Labor & Power Cost per
+              <div class="row g-2 align-items-center roi-mix-row">
+                <div class="col-12 col-sm-7">
+                  <label for="overheadCost" class="small text-secondary fw-bold mb-0"><i class="fas fa-bolt me-1" aria-hidden="true"></i> Labor &amp; Power Cost per
                     Brick:</label>
                 </div>
-                <div class="col-4">
+                <div class="col-12 col-sm-5">
                   <div class="input-group input-group-sm">
-                    <label for="overheadCost" class="visually-hidden">Labor and Power Overhead Cost per Brick</label>
                     <span class="input-group-text">₹</span>
                     <input type="number" class="form-control" id="overheadCost" value="0.45" step="0.05"
                       oninput="calculateROI()" aria-label="Labor and Power Overhead Cost per Brick">
@@ -827,23 +821,22 @@
 
           <!-- Right Calculation Results Column -->
           <div class="col-lg-5">
-            <div class="p-4 p-md-5 rounded-4"
-              style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); color: #FFFFFF; border-radius: 24px;">
-              <h5
-                class="text-white mb-4 border-bottom border-secondary pb-3 d-flex align-items-center justify-content-between">
-                <span><i class="fas fa-chart-pie text-info me-2"></i> Plant ROI Summary</span>
+            <div class="p-3 p-sm-4 p-md-5 rounded-4 roi-summary-panel">
+              <h3
+                class="h5 text-white mb-4 border-bottom border-secondary pb-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+                <span><i class="fas fa-chart-pie text-info me-2" aria-hidden="true"></i> Plant ROI Summary</span>
                 <span class="badge bg-info text-dark font-normal small">Live Result</span>
-              </h5>
+              </h3>
 
-              <div class="row g-3 mb-3">
+              <div class="row g-2 g-sm-3 mb-3">
                 <div class="col-6">
-                  <div class="p-3 rounded-3" style="background: rgba(255, 255, 255, 0.07);">
+                  <div class="p-2 p-sm-3 rounded-3 roi-stat-tile">
                     <small class="text-white-50 d-block mb-1">Mfg Cost / Brick</small>
                     <span class="h5 text-warning fw-bold mb-0" id="costPerBrick">₹ 3.25</span>
                   </div>
                 </div>
                 <div class="col-6">
-                  <div class="p-3 rounded-3" style="background: rgba(255, 255, 255, 0.07);">
+                  <div class="p-2 p-sm-3 rounded-3 roi-stat-tile">
                     <small class="text-white-50 d-block mb-1">Profit / Brick</small>
                     <span class="h5 text-success fw-bold mb-0" id="profitPerBrick">₹ 2.25</span>
                   </div>
@@ -851,36 +844,35 @@
               </div>
 
               <!-- Monthly Production & Consumption Box -->
-              <div class="p-3 rounded-3 mb-3"
-                style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1);">
-                <div class="d-flex justify-content-between mb-2">
+              <div class="p-3 rounded-3 mb-3 roi-consumption-box">
+                <div class="d-flex flex-wrap justify-content-between gap-1 mb-2">
                   <span class="text-white-50 small">Monthly Production:</span>
                   <span class="text-white fw-bold small" id="monthlyBricks">250,000 Bricks</span>
                 </div>
-                <div class="d-flex justify-content-between mb-1">
+                <div class="d-flex flex-wrap justify-content-between gap-1 mb-1">
                   <span class="text-white-50 small">Fly Ash Required:</span>
                   <span class="text-info fw-bold small" id="flyAshReq">450 Tons</span>
                 </div>
-                <div class="d-flex justify-content-between">
+                <div class="d-flex flex-wrap justify-content-between gap-1">
                   <span class="text-white-50 small">Cement Required:</span>
                   <span class="text-info fw-bold small" id="cementReq">1,500 Bags</span>
                 </div>
               </div>
 
               <!-- Net Profit Highlight Box -->
-              <div class="p-3 rounded-3 border border-info" style="background: rgba(2, 132, 199, 0.18);">
+              <div class="p-3 rounded-3 border border-info roi-profit-highlight">
                 <small class="text-info text-uppercase fw-bold tracking-wider d-block mb-1">Estimated Net Monthly
                   Profit</small>
-                <div class="d-flex align-items-baseline">
-                  <span class="display-6 text-white fw-bold me-2" id="monthlyProfit">₹ 5.62 Lakhs</span>
+                <div class="d-flex flex-wrap align-items-baseline gap-1">
+                  <span class="display-6 text-white fw-bold me-1 roi-monthly-profit-val" id="monthlyProfit">₹ 5.62 Lakhs</span>
                   <small class="text-white-50">/ Month</small>
                 </div>
               </div>
 
               <div class="mt-4 pt-2 d-flex flex-column align-items-stretch gap-2">
                 <a href="contact" class="btn btn-primary rounded-pill w-100 text-center py-2"><i
-                    class="fas fa-paper-plane me-2"></i> Get Plant Cost & Quote Proposal</a>
-                <small class="text-white-50 text-center small"><i class="fas fa-shield-alt me-1"></i> Tailored mix
+                    class="fas fa-paper-plane me-2" aria-hidden="true"></i> Get Plant Cost &amp; Quote Proposal</a>
+                <small class="text-white-50 text-center small"><i class="fas fa-shield-alt me-1" aria-hidden="true"></i> Tailored mix
                   calculations provided by Jee Engineers.</small>
               </div>
             </div>
