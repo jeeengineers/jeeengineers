@@ -645,12 +645,26 @@ li {
 #roi-calculator .card:hover .col-lg-5 h4,
 #roi-calculator .card:hover .col-lg-5 h3,
 #roi-calculator .card:hover .text-white,
-#roi-calculator .card:hover h3 span,
-#roi-calculator .card:hover h3 i,
-#roi-calculator .card:hover h5 span,
-#roi-calculator .card:hover h5 i {
+#roi-calculator .card:hover .col-lg-5 h3 > span:first-child,
+#roi-calculator .card:hover .col-lg-5 h5 > span:first-child {
     color: #FFFFFF !important;
     -webkit-text-fill-color: #FFFFFF !important;
+}
+
+#roi-calculator .card:hover .col-lg-7 .roi-mix-box h3,
+#roi-calculator .card:hover .col-lg-7 .roi-mix-box h3 span:first-child {
+    color: #0F172A !important;
+    -webkit-text-fill-color: #0F172A !important;
+}
+
+#roi-calculator .card:hover .col-lg-7 .roi-mix-box .badge.text-primary {
+    color: #0284C7 !important;
+    -webkit-text-fill-color: #0284C7 !important;
+}
+
+#roi-calculator .card:hover .col-lg-7 .roi-mix-box h3 i.text-primary {
+    color: #0284C7 !important;
+    -webkit-text-fill-color: #0284C7 !important;
 }
 
 #roi-calculator .card:hover .text-dark,
