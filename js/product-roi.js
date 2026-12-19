@@ -1,5 +1,5 @@
 /**
- * Interactive Production & Profitability Estimator for JEE 4-in-1 Series (1800, 2160, 2700, 2880, 3780, 4860)
+ * Interactive Production & Profitability Estimator for JEE 4-in-1 Series (960, 1800, 2160, 2700, 2880, 3780, 4860)
  * ES2022+ | Zero inline handlers | Indian locale formatting
  */
 
@@ -10,6 +10,7 @@ const MACHINE_SHIFT_HOURS = {
   'jee-2700': 8,
   'jee-2160': 8,
   'jee-1800': 8,
+  'jee-960': 8,
 };
 
 const MACHINE_PRESETS = {
@@ -516,6 +517,42 @@ const MACHINE_PRESETS = {
       costMax: 46.0,
       costStep: 1.0,
       costDefault: 29.0,
+    },
+  },
+  'jee-960': {
+    brick9: {
+      label: 'Fly Ash Bricks (230×110×75 mm)',
+      unit: 'Bricks',
+      perHour: 960,
+      min: 2000,
+      max: 10000,
+      step: 200,
+      defaultQty: 7600,
+      sellMin: 4.0,
+      sellMax: 9.0,
+      sellStep: 0.25,
+      sellDefault: 5.5,
+      costMin: 2.5,
+      costMax: 6.0,
+      costStep: 0.1,
+      costDefault: 3.6,
+    },
+    brick10: {
+      label: 'Fly Ash Bricks (250×125×75 mm)',
+      unit: 'Bricks',
+      perHour: 960,
+      min: 2000,
+      max: 10000,
+      step: 200,
+      defaultQty: 7600,
+      sellMin: 5.0,
+      sellMax: 12.0,
+      sellStep: 0.25,
+      sellDefault: 7.0,
+      costMin: 3.0,
+      costMax: 8.0,
+      costStep: 0.1,
+      costDefault: 4.5,
     },
   },
 };
