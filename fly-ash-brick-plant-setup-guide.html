@@ -36,34 +36,32 @@
     <!-- Suggestion: Use a relevant image -->
 
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://jeeengineers.com/setting-up-fly-ash-brick-plant"
-        },
-        "headline": "Setting Up a Fly Ash Brick Plant: Infrastructure, Machinery, and Costs",
-        "image": [
-            "https://jeeengineers.com/img/plant-setup-hero.png", // Suggestion: Use a relevant image
-            "https://jeeengineers.com/img/plant-layout-feature.png" // Suggestion: Use a relevant image
-         ],
-        "datePublished": "YYYY-MM-DD", // Optional: Add publish date
-        "author": {
-          "@type": "Organization",
-          "name": "Jee Engineers"
-        },
-         "publisher": {
-          "@type": "Organization",
-          "name": "Jee Engineers",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeeengineers.com/img/Jee-Engineers_logo.png"
-          }
-        },
-        "description": "A comprehensive guide to setting up a fly ash brick plant, covering essential infrastructure requirements, machinery selection, and detailed cost considerations."
-      }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jeeengineers.com/fly-ash-brick-plant-setup-guide"
+  },
+  "headline": "Setting Up a Fly Ash Brick Plant: Infrastructure, Machinery, and Costs",
+  "image": [
+    "https://jeeengineers.com/img/hero-img.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Jee Engineers"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Jee Engineers",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jeeengineers.com/img/Jee-Engineers_logo.webp"
+    }
+  },
+  "description": "Step-by-step guide to setting up a fly ash brick plant including power load, water cooling, machinery layout, and site readiness."
+}
+  </script>
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="img/favicon.ico" />
@@ -129,6 +127,46 @@
       ]
     }
     </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much electrical power connection should I plan for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Power depends on your chosen model: 7.5 HP (JEE-430), 18 HP (JEE-960), 36 HP / 27 kW (JEE-1800), 39 HP / 29.25 kW (JEE-2160), 53.5 HP / 40.12 kW (JEE-3780), 55.5 HP / 42 kW (JEE-2700/2880), and 79.5 HP / 60 kW (JEE-4860) on a stable 3-phase supply."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do the automatic hydraulic presses require water for oil cooling?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every automatic model from JEE-960 through JEE-4860 includes a water-cooled hydraulic oil tank (350 Ltr. to 550 Ltr.), so plan a continuous water supply for mixing, brick curing, and hydraulic oil cooling."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many workers are required to start a small plant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For the semi-automatic JEE-430, the rated crew is 4 unskilled workers and 1 skilled operator per shift. Automated PLC lines with built-in auto stackers (JEE-1800, JEE-2700, JEE-2880, JEE-4860) further reduce manual discharge handling; exact crew counts are confirmed on your plant layout."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Jee Engineers help with foundation layout and commissioning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We provide foundation guidance, on-site hydraulic and PLC commissioning, raw material mix trials, and operator training from Ahmedabad, Gujarat."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 
 <body>
@@ -435,7 +473,84 @@
     <!-- Blog Content End -->
 
 
-      <!-- Recommended JEE Series Machines Start -->
+        <!-- Guide FAQs Start -->
+  <section class="container-fluid py-5 bg-light" id="guide-faqs">
+    <div class="container py-3">
+      <div class="mx-auto text-center matrix-heading-wrap mb-4">
+        <div class="btn btn-sm border rounded-pill text-primary px-3 mb-3">Frequently Asked Questions</div>
+        <h2 class="text-dark mb-2">Plant Setup FAQs</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="accordion" id="setupFaqAccordion">
+            <div class="accordion-item border-0 mb-3 rounded shadow-sm">
+              <h3 class="accordion-header" id="setupFaqAccordionH1">
+                <button class="accordion-button fw-bold text-dark" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#setupFaqAccordionC1"
+                  aria-expanded="true" aria-controls="setupFaqAccordionC1">
+                  How much electrical power connection should I plan for?
+                </button>
+              </h3>
+              <div id="setupFaqAccordionC1" class="accordion-collapse collapse show"
+                aria-labelledby="setupFaqAccordionH1" data-bs-parent="#setupFaqAccordion">
+                <div class="accordion-body text-secondary">
+                  Power depends on your chosen model: 7.5 HP (JEE-430), 18 HP (JEE-960), 36 HP / 27 kW (JEE-1800), 39 HP / 29.25 kW (JEE-2160), 53.5 HP / 40.12 kW (JEE-3780), 55.5 HP / 42 kW (JEE-2700/2880), and 79.5 HP / 60 kW (JEE-4860) on a stable 3-phase supply.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-3 rounded shadow-sm">
+              <h3 class="accordion-header" id="setupFaqAccordionH2">
+                <button class="accordion-button collapsed fw-bold text-dark" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#setupFaqAccordionC2"
+                  aria-expanded="false" aria-controls="setupFaqAccordionC2">
+                  Do the automatic hydraulic presses require water for oil cooling?
+                </button>
+              </h3>
+              <div id="setupFaqAccordionC2" class="accordion-collapse collapse"
+                aria-labelledby="setupFaqAccordionH2" data-bs-parent="#setupFaqAccordion">
+                <div class="accordion-body text-secondary">
+                  Yes. Every automatic model from JEE-960 through JEE-4860 includes a water-cooled hydraulic oil tank (350 Ltr. to 550 Ltr.), so plan a continuous water supply for mixing, brick curing, and hydraulic oil cooling.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-3 rounded shadow-sm">
+              <h3 class="accordion-header" id="setupFaqAccordionH3">
+                <button class="accordion-button collapsed fw-bold text-dark" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#setupFaqAccordionC3"
+                  aria-expanded="false" aria-controls="setupFaqAccordionC3">
+                  How many workers are required to start a small plant?
+                </button>
+              </h3>
+              <div id="setupFaqAccordionC3" class="accordion-collapse collapse"
+                aria-labelledby="setupFaqAccordionH3" data-bs-parent="#setupFaqAccordion">
+                <div class="accordion-body text-secondary">
+                  For the semi-automatic JEE-430, the rated crew is 4 unskilled workers and 1 skilled operator per shift. Automated PLC lines with built-in auto stackers (JEE-1800, JEE-2700, JEE-2880, JEE-4860) further reduce manual discharge handling; exact crew counts are confirmed on your plant layout.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-3 rounded shadow-sm">
+              <h3 class="accordion-header" id="setupFaqAccordionH4">
+                <button class="accordion-button collapsed fw-bold text-dark" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#setupFaqAccordionC4"
+                  aria-expanded="false" aria-controls="setupFaqAccordionC4">
+                  Does Jee Engineers help with foundation layout and commissioning?
+                </button>
+              </h3>
+              <div id="setupFaqAccordionC4" class="accordion-collapse collapse"
+                aria-labelledby="setupFaqAccordionH4" data-bs-parent="#setupFaqAccordion">
+                <div class="accordion-body text-secondary">
+                  Yes. We provide foundation guidance, on-site hydraulic and PLC commissioning, raw material mix trials, and operator training from Ahmedabad, Gujarat.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Guide FAQs End -->
+
+<!-- Recommended JEE Series Machines Start -->
   <section class="container-fluid py-4">
     <div class="container">
       <div class="guide-machines-box">

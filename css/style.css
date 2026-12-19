@@ -1539,10 +1539,15 @@ li {
     transition: all 0.2s ease;
 }
 
-.products-filter-btn.is-active {
+.products-filter-btn.is-active,
+.products-filter-btn.is-active:hover,
+.products-filter-btn.is-active:focus,
+.products-filter-btn:hover,
+.products-filter-btn:focus-visible {
     background: linear-gradient(135deg, #0284C7 0%, #2563EB 100%) !important;
     border-color: transparent !important;
     color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
     box-shadow: 0 6px 16px -4px rgba(2, 132, 199, 0.35);
 }
 
