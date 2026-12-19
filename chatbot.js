@@ -72,8 +72,8 @@ document.addEventListener('DOMContentLoaded', function () {
     // Add this new section to the knowledgeBase object with related blog/page URLs
     const relatedPages = {
         "maintenance": [
-            { title: "Maintenance Tips for Brick Making Machines", url: "maintenance-tips-brick-making-machines" },
-            { title: "Fly Ash Brick Machine Working Principle", url: "fly-ash-brick-machine-working-principle" }
+            { title: "Maintenance Tips for Brick Making Machines", url: "maintenance-tips-for-brick-making-machines" },
+            { title: "Fly Ash Brick Machine Working Principle", url: "fly-ash-bricks-machine-making-principle" }
         ],
         "fly ash": [
             { title: "What is Fly Ash Bricks", url: "what-is-fly-ash-bricks" },
@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', function () {
             { title: "Sustainable Construction with Fly Ash Bricks", url: "sustainable-construction-with-fly-ash-bricks" }
         ],
         "working principle": [
-            { title: "Fly Ash Brick Machine Working Principle", url: "fly-ash-brick-machine-working-principle" },
+            { title: "Fly Ash Brick Machine Working Principle", url: "fly-ash-bricks-machine-making-principle" },
             { title: "How Fly Ash Bricks Are Made", url: "how-fly-ash-bricks-are-made" }
         ],
         "sustainable": [
@@ -91,7 +91,7 @@ document.addEventListener('DOMContentLoaded', function () {
         ],
         "products": [
             { title: "Products", url: "products" },
-            { title: "Fly Ash Brick Machine Working Principle", url: "fly-ash-brick-machine-working-principle" }
+            { title: "Fly Ash Brick Machine Working Principle", url: "fly-ash-bricks-machine-making-principle" }
         ],
         "contact": [
             { title: "Contact Us", url: "contact" }

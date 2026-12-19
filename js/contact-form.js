@@ -122,11 +122,21 @@ document.addEventListener('DOMContentLoaded', function () {
   function showAlert(alertBox, msg, type) {
     if (!alertBox) return;
     alertBox.className = `col-12 mt-3 alert alert-${type} alert-dismissible fade show formAlertBox`;
-    alertBox.innerHTML = `
-      <i class="fa ${type === 'danger' ? 'fa-exclamation-triangle' : 'fa-info-circle'} me-2" aria-hidden="true"></i>
-      ${msg}
-      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-    `;
+    alertBox.textContent = '';
+
+    const icon = document.createElement('i');
+    icon.className = `fa ${type === 'danger' ? 'fa-exclamation-triangle' : 'fa-info-circle'} me-2`;
+    icon.setAttribute('aria-hidden', 'true');
+
+    const textNode = document.createTextNode(String(msg));
+
+    const closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'btn-close';
+    closeBtn.setAttribute('data-bs-dismiss', 'alert');
+    closeBtn.setAttribute('aria-label', 'Close');
+
+    alertBox.append(icon, textNode, closeBtn);
     alertBox.style.display = 'block';
     alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }

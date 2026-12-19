@@ -1,0 +1,727 @@
+/* Dedicated Product Detail Page Stylesheet - Jee Engineers */
+/* Scoped under .jee-product-page to avoid unintended overrides on existing pages */
+
+.jee-product-page .spinner-grow-lg {
+    width: 3rem;
+    height: 3rem;
+}
+
+.jee-product-page .search-modal-content {
+    background: rgba(15, 23, 42, 0.94);
+    backdrop-filter: blur(12px);
+}
+
+.jee-product-page .search-close-btn {
+    width: 2.5rem;
+    height: 2.5rem;
+    opacity: 0.9;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.jee-product-page .search-close-btn:hover {
+    opacity: 1;
+    transform: scale(1.06);
+}
+
+.jee-product-page .search-results-wrap {
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Bootstrap v5.0.0 compatibility utilities scoped to product page */
+.jee-product-page .fw-semibold {
+    font-weight: 600 !important;
+}
+
+.jee-product-page .rounded-4 {
+    border-radius: 20px !important;
+}
+
+.jee-product-page .modal-header-brand {
+    background: linear-gradient(135deg, #0284C7 0%, #2563EB 100%);
+    color: #FFFFFF;
+}
+
+.jee-product-page .btn-whatsapp {
+    background: linear-gradient(135deg, #15803D 0%, #16A34A 100%) !important;
+    border: none !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 14px rgba(21, 128, 61, 0.3) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.jee-product-page .btn-whatsapp:hover,
+.jee-product-page .btn-whatsapp:focus {
+    background: linear-gradient(135deg, #166534 0%, #15803D 100%) !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    box-shadow: 0 8px 20px rgba(21, 128, 61, 0.4) !important;
+    transform: translateY(-2px);
+}
+
+/* Override global .card padding/hover scale inside product page for clean mobile layouts */
+.jee-product-page .product-card {
+    background: #FFFFFF !important;
+    border: 1px solid rgba(226, 232, 240, 0.95) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 10px 30px -8px rgba(15, 23, 42, 0.07) !important;
+    padding: 1.5rem !important;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease !important;
+    transform: none !important;
+}
+
+.jee-product-page .product-card:hover {
+    transform: none !important;
+    border-color: rgba(2, 132, 199, 0.3) !important;
+    box-shadow: 0 16px 36px -10px rgba(2, 132, 199, 0.14) !important;
+}
+
+.jee-product-page .product-card-flush {
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.jee-product-page .product-card-feature {
+    padding: 1.5rem !important;
+    transition: transform 0.25s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+
+.jee-product-page .product-card-feature:hover {
+    transform: translateY(-4px) !important;
+    border-color: rgba(2, 132, 199, 0.35) !important;
+}
+
+.jee-product-page .section-heading-wrap {
+    max-width: 720px;
+}
+
+.jee-product-page .section-heading-wrap-sm {
+    max-width: 640px;
+}
+
+/* Hero Section Refinements */
+.jee-product-page .product-hero {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+}
+
+.jee-product-page .hero-summary {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    max-width: 58ch;
+}
+
+.jee-product-page .hero-key-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.jee-product-page .hero-stat-pill {
+    background: #FFFFFF;
+    border: 1px solid rgba(2, 132, 199, 0.18);
+    border-radius: 14px;
+    padding: 0.75rem 0.85rem;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    text-align: center;
+}
+
+.jee-product-page .hero-stat-value {
+    display: block;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: #0284C7;
+    line-height: 1.2;
+}
+
+.jee-product-page .hero-stat-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #475569;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    margin-top: 0.2rem;
+}
+
+.jee-product-page .hero-machine-img {
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* Solid badges (override global .text-primary gradient clipping) */
+.jee-product-page .badge-solid-primary {
+    background: linear-gradient(135deg, #0284C7 0%, #2563EB 100%);
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    font-weight: 600;
+}
+
+.jee-product-page .badge-soft-primary {
+    background: rgba(2, 132, 199, 0.1);
+    color: #0369A1 !important;
+    -webkit-text-fill-color: #0369A1 !important;
+    border: 1px solid rgba(2, 132, 199, 0.22);
+    font-weight: 600;
+}
+
+.jee-product-page .badge-soft-success {
+    background: rgba(22, 163, 74, 0.1);
+    color: #15803D !important;
+    -webkit-text-fill-color: #15803D !important;
+    border: 1px solid rgba(22, 163, 74, 0.25);
+    font-weight: 600;
+}
+
+.jee-product-page .badge-soft-warning {
+    background: rgba(217, 119, 6, 0.12);
+    color: #92400E !important;
+    -webkit-text-fill-color: #92400E !important;
+    border: 1px solid rgba(217, 119, 6, 0.28);
+    font-weight: 600;
+}
+
+.jee-product-page .badge-fit {
+    width: fit-content;
+}
+
+/* Model Selector Pills */
+.jee-product-page .model-selector-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: flex-end;
+}
+
+.jee-product-page .model-selector-links .btn {
+    font-size: 0.875rem;
+    padding: 0.55rem 1rem;
+    white-space: nowrap;
+}
+
+/* Product Showcase Image Card */
+.jee-product-page .showcase-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1995 / 788;
+    object-fit: contain;
+    background: #F8FAFC;
+    border-radius: 14px;
+    border: 1px solid rgba(226, 232, 240, 0.9);
+}
+
+.jee-product-page .showcase-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.jee-product-page .showcase-meta-item {
+    background: #F8FAFC;
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    border-radius: 12px;
+    padding: 0.7rem 0.9rem;
+}
+
+.jee-product-page .showcase-meta-item small {
+    display: block;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748B;
+    font-weight: 600;
+}
+
+.jee-product-page .showcase-meta-item strong {
+    display: block;
+    font-size: 0.95rem;
+    color: #0F172A;
+    margin-top: 0.15rem;
+}
+
+/* Technical Specifications & 4-in-1 Output Tables */
+.jee-product-page .specs-table th,
+.jee-product-page .specs-table td {
+    padding: 0.82rem 1rem;
+    vertical-align: middle;
+    border-color: rgba(226, 232, 240, 0.85);
+}
+
+.jee-product-page .specs-table thead th {
+    background: #F1F5F9;
+    color: #0F172A;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border-bottom: 2px solid rgba(2, 132, 199, 0.22);
+}
+
+.jee-product-page .specs-table tbody th {
+    color: #1E293B;
+    font-weight: 600;
+    width: 46%;
+}
+
+.jee-product-page .specs-table tbody td {
+    color: #334155;
+    font-weight: 500;
+}
+
+.jee-product-page .output-table {
+    min-width: 640px;
+}
+
+.jee-product-page .output-table th,
+.jee-product-page .output-table td {
+    padding: 1rem 1.15rem;
+    vertical-align: middle;
+    border-color: rgba(226, 232, 240, 0.9);
+}
+
+.jee-product-page .output-table thead th {
+    background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border-bottom: none;
+}
+
+.jee-product-page .output-number-pill {
+    display: inline-block;
+    min-width: 58px;
+    padding: 0.3rem 0.65rem;
+    border-radius: 50rem;
+    background: rgba(2, 132, 199, 0.1);
+    color: #0369A1;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+/* Feature Icon Squares */
+.jee-product-page .feature-icon-box {
+    width: 54px;
+    height: 54px;
+    min-width: 54px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #0284C7 0%, #2563EB 100%);
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 18px rgba(2, 132, 199, 0.24);
+}
+
+.jee-product-page .feature-icon-box i {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    font-size: 1.25rem;
+}
+
+.jee-product-page .advantage-icon-circle {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 50%;
+    background: rgba(2, 132, 199, 0.1);
+    color: #0284C7;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Connected Power Breakdown Bars */
+.jee-product-page .power-item {
+    padding: 0.85rem 0;
+    border-bottom: 1px dashed rgba(203, 213, 225, 0.9);
+}
+
+.jee-product-page .power-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.jee-product-page .power-progress {
+    height: 10px;
+    border-radius: 50rem;
+    background: #E2E8F0;
+    overflow: hidden;
+}
+
+.jee-product-page .power-bar-mixer {
+    width: 37.7%;
+    background: linear-gradient(90deg, #0284C7, #2563EB);
+}
+
+.jee-product-page .power-bar-hydraulic {
+    width: 18.9%;
+    background: linear-gradient(90deg, #0EA5E9, #0284C7);
+}
+
+.jee-product-page .power-bar-batching {
+    width: 18.9%;
+    background: linear-gradient(90deg, #2563EB, #4F46E5);
+}
+
+.jee-product-page .power-bar-vibrator {
+    width: 12.6%;
+    background: linear-gradient(90deg, #7C3AED, #6366F1);
+}
+
+.jee-product-page .power-bar-stacker {
+    width: 7.5%;
+    background: linear-gradient(90deg, #0D9488, #14B8A6);
+}
+
+.jee-product-page .power-bar-conveyor {
+    width: 2.5%;
+    background: #64748B;
+}
+
+.jee-product-page .power-bar-feeder {
+    width: 1.9%;
+    background: #94A3B8;
+}
+
+/* ROI Estimator */
+.jee-product-page .roi-summary-box {
+    background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    color: #FFFFFF;
+    border-radius: 18px;
+    padding: 1.5rem;
+}
+
+.jee-product-page .roi-summary-box .roi-metric-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #CBD5E1;
+    -webkit-text-fill-color: #CBD5E1;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.jee-product-page .roi-summary-box .roi-metric-val {
+    color: #FFFFFF;
+    -webkit-text-fill-color: #FFFFFF;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+}
+
+.jee-product-page .roi-summary-box .roi-metric-accent {
+    color: #38BDF8;
+    -webkit-text-fill-color: #38BDF8;
+}
+
+.jee-product-page .roi-summary-box .roi-metric-success {
+    color: #4ADE80;
+    -webkit-text-fill-color: #4ADE80;
+}
+
+.jee-product-page .roi-summary-box .roi-metric-danger {
+    color: #F87171;
+    -webkit-text-fill-color: #F87171;
+}
+
+/* 6-Step Automated Production Line Flow */
+.jee-product-page .process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.jee-product-page .process-step-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(226, 232, 240, 0.95);
+    border-radius: 18px;
+    padding: 1.4rem;
+    box-shadow: 0 8px 24px -8px rgba(15, 23, 42, 0.06);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.jee-product-page .process-step-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(2, 132, 199, 0.35);
+    box-shadow: 0 14px 30px -10px rgba(2, 132, 199, 0.16);
+}
+
+.jee-product-page .process-step-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.9rem;
+}
+
+.jee-product-page .process-step-num {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #0284C7 0%, #2563EB 100%);
+    color: #FFFFFF;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 14px rgba(2, 132, 199, 0.25);
+}
+
+.jee-product-page .process-step-power {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: #0369A1;
+    background: rgba(2, 132, 199, 0.1);
+    border: 1px solid rgba(2, 132, 199, 0.2);
+    border-radius: 50rem;
+    padding: 0.25rem 0.65rem;
+}
+
+/* Model Comparison Matrix */
+.jee-product-page .comparison-table {
+    min-width: 720px;
+}
+
+.jee-product-page .comparison-table th,
+.jee-product-page .comparison-table td {
+    padding: 0.95rem 1rem;
+    vertical-align: middle;
+    border-color: rgba(226, 232, 240, 0.9);
+}
+
+.jee-product-page .comparison-table thead th {
+    background: #F1F5F9;
+    color: #0F172A;
+    font-size: 0.85rem;
+    font-weight: 700;
+    border-bottom: 2px solid rgba(2, 132, 199, 0.22);
+}
+
+.jee-product-page .comparison-table .comparison-highlight-col {
+    background: rgba(2, 132, 199, 0.06);
+}
+
+.jee-product-page .comparison-table thead .comparison-highlight-col {
+    background: linear-gradient(135deg, #0284C7 0%, #2563EB 100%);
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Scope of Supply & Plant Readiness Lists */
+.jee-product-page .scope-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+.jee-product-page .scope-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px dashed rgba(203, 213, 225, 0.85);
+    color: #334155;
+    font-size: 0.95rem;
+}
+
+.jee-product-page .scope-list li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.jee-product-page .scope-list i {
+    margin-top: 0.28rem;
+    flex-shrink: 0;
+}
+
+/* Optional clean framing if replacing transparent PNG with rectangular photo */
+.jee-product-page .hero-photo-frame {
+    background: #FFFFFF;
+    padding: 0.75rem;
+    border: 1px solid rgba(226, 232, 240, 0.95);
+    box-shadow: 0 18px 40px -12px rgba(15, 23, 42, 0.14);
+    animation: none !important;
+    filter: none !important;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .jee-product-page .hero-header img {
+        animation: none !important;
+    }
+
+    .jee-product-page .process-step-card,
+    .jee-product-page .product-card-feature,
+    .jee-product-page .btn-whatsapp {
+        transition: none !important;
+    }
+}
+
+.jee-product-page .roi-summary-box .roi-divider {
+    border-color: rgba(255, 255, 255, 0.16);
+    opacity: 1;
+}
+
+.jee-product-page .roi-preset-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.jee-product-page .roi-preset-btn.is-active {
+    background: linear-gradient(135deg, #0284C7 0%, #2563EB 100%) !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    border-color: transparent !important;
+}
+
+.jee-product-page .roi-note {
+    font-size: 0.78rem;
+    color: #94A3B8;
+    -webkit-text-fill-color: #94A3B8;
+}
+
+/* Quote Form & Textarea */
+.jee-product-page .quote-textarea {
+    height: 120px;
+}
+
+.jee-product-page .border-accent-start {
+    border-left: 4px solid #0284C7 !important;
+}
+
+.jee-product-page .border-accent-top {
+    border-top: 4px solid #0284C7 !important;
+}
+
+.jee-product-page .highlight-banner {
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.08) 0%, rgba(37, 99, 235, 0.12) 100%) !important;
+    border: 1px solid rgba(2, 132, 199, 0.24) !important;
+}
+
+/* Section spacing refinement */
+.jee-product-page .product-section {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+}
+
+/* Accordion refinement inside product page */
+.jee-product-page .product-faq-item {
+    border: 1px solid rgba(226, 232, 240, 0.95) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 6px 18px -6px rgba(15, 23, 42, 0.06) !important;
+    margin-bottom: 0.85rem;
+    overflow: hidden;
+    padding: 0 !important;
+}
+
+.jee-product-page .product-faq-item .accordion-button {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.02rem;
+    padding: 1.15rem 1.25rem !important;
+}
+
+.jee-product-page .product-faq-item .accordion-body {
+    padding: 1.15rem 1.25rem 1.35rem !important;
+    line-height: 1.7;
+}
+
+/* Last Updated Metadata */
+.jee-product-page .updated-stamp {
+    font-size: 0.85rem;
+    color: #64748B;
+}
+
+/* Responsive Breakpoints */
+@media (min-width: 992px) {
+    .jee-product-page .product-card {
+        padding: 2rem !important;
+    }
+
+    .jee-product-page .product-card-flush {
+        padding: 0 !important;
+    }
+
+    .jee-product-page .product-section {
+        padding-top: 4.5rem;
+        padding-bottom: 4.5rem;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .jee-product-page .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .jee-product-page .model-selector-links {
+        justify-content: center;
+    }
+
+    .jee-product-page .hero-summary {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .jee-product-page .py-5 {
+        padding-top: 2.75rem !important;
+        padding-bottom: 2.75rem !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .jee-product-page .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .jee-product-page .hero-key-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .jee-product-page .showcase-meta-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .jee-product-page .model-selector-links .btn {
+        flex: 1 1 calc(50% - 0.5rem);
+        text-align: center;
+        font-size: 0.8rem;
+        padding: 0.5rem 0.65rem;
+        white-space: normal;
+    }
+
+    .jee-product-page .specs-table th,
+    .jee-product-page .specs-table td {
+        padding: 0.68rem 0.75rem;
+        font-size: 0.88rem;
+    }
+
+    .jee-product-page .specs-table tbody th {
+        width: 52%;
+    }
+
+    .jee-product-page .product-card {
+        padding: 1.15rem !important;
+        border-radius: 16px !important;
+    }
+
+    .jee-product-page .product-card-flush {
+        padding: 0 !important;
+    }
+
+    .jee-product-page .roi-summary-box {
+        padding: 1.15rem;
+    }
+}
