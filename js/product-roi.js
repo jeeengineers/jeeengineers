@@ -1,5 +1,5 @@
 /**
- * Interactive Production & Profitability Estimator for JEE 4-in-1 Series (960, 1800, 2160, 2700, 2880, 3780, 4860)
+ * Interactive Production & Profitability Estimator for JEE Series (430, 960, 1800, 2160, 2700, 2880, 3780, 4860)
  * ES2022+ | Zero inline handlers | Indian locale formatting
  */
 
@@ -11,6 +11,7 @@ const MACHINE_SHIFT_HOURS = {
   'jee-2160': 8,
   'jee-1800': 8,
   'jee-960': 8,
+  'jee-430': 8,
 };
 
 const MACHINE_PRESETS = {
@@ -555,6 +556,59 @@ const MACHINE_PRESETS = {
       costDefault: 4.5,
     },
   },
+  'jee-430': {
+    brick9: {
+      label: 'Fly Ash Bricks (9×4×3 inch)',
+      unit: 'Bricks',
+      note: 'Reference rated output: 4,500 bricks per shift (9×4×3 inch; 3 bricks per operation).',
+      min: 1500,
+      max: 6000,
+      step: 100,
+      defaultQty: 4500,
+      sellMin: 4.0,
+      sellMax: 9.0,
+      sellStep: 0.25,
+      sellDefault: 5.5,
+      costMin: 2.5,
+      costMax: 6.0,
+      costStep: 0.1,
+      costDefault: 3.6,
+    },
+    brick96: {
+      label: 'Fly Ash Bricks (9×6×3 inch)',
+      unit: 'Bricks',
+      note: 'Reference rated output: 3,500 bricks per shift (9×6×3 inch).',
+      min: 1000,
+      max: 5000,
+      step: 100,
+      defaultQty: 3500,
+      sellMin: 6.0,
+      sellMax: 14.0,
+      sellStep: 0.25,
+      sellDefault: 8.5,
+      costMin: 3.5,
+      costMax: 9.5,
+      costStep: 0.1,
+      costDefault: 5.5,
+    },
+    paver: {
+      label: 'Zigzag Paver Block',
+      unit: 'Pavers',
+      note: 'Reference rated output: 3,500 zigzag paver blocks per shift.',
+      min: 1000,
+      max: 5000,
+      step: 100,
+      defaultQty: 3500,
+      sellMin: 12.0,
+      sellMax: 28.0,
+      sellStep: 0.5,
+      sellDefault: 18.0,
+      costMin: 8.0,
+      costMax: 20.0,
+      costStep: 0.5,
+      costDefault: 12.5,
+    },
+  },
 };
 
 const inrFormatter = new Intl.NumberFormat('en-IN', {
@@ -671,7 +725,9 @@ function initProductPage() {
     if (sellLabelEl) sellLabelEl.textContent = `Est. Selling Price per Unit (₹)`;
     if (costLabelEl) costLabelEl.textContent = `Est. Production Cost per Unit (₹)`;
     if (presetNoteEl) {
-      presetNoteEl.textContent = `Reference rated output: ${inrFormatter.format(preset.perHour)} ${preset.unit.toLowerCase()}/hr (${inrFormatter.format(Math.round(preset.perHour * shiftHours))} per ${shiftHours}-hr rated shift).`;
+      presetNoteEl.textContent = preset.note
+        ? preset.note
+        : `Reference rated output: ${inrFormatter.format(preset.perHour)} ${preset.unit.toLowerCase()}/hr (${inrFormatter.format(Math.round(preset.perHour * shiftHours))} per ${shiftHours}-hr rated shift).`;
     }
 
     presetButtons.forEach((btn) => {

@@ -1361,3 +1361,151 @@ li {
         transform: none !important;
     }
 }
+
+/* =====================================================
+   PRODUCTS PAGE: Technical Specifications Matrix
+   ===================================================== */
+.matrix-heading-wrap {
+    max-width: 720px;
+}
+
+.matrix-scroll-hint {
+    font-size: 0.8rem;
+    color: #64748B;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+@media (min-width: 1200px) {
+    .matrix-scroll-hint {
+        display: none;
+    }
+}
+
+.products-comparison-wrap {
+    background: #FFFFFF;
+    border: 1px solid rgba(226, 232, 240, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.08);
+    overflow: hidden;
+}
+
+.products-comparison-scroll {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.products-comparison-table {
+    width: 100%;
+    min-width: 1040px;
+    margin-bottom: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #FFFFFF;
+}
+
+.products-comparison-table thead th {
+    background: #F1F5F9 !important;
+    color: #0F172A;
+    font-size: 0.84rem;
+    font-weight: 700;
+    padding: 1rem 0.75rem;
+    border-bottom: 2px solid rgba(2, 132, 199, 0.25);
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.products-comparison-table thead th a {
+    color: #0369A1;
+    text-decoration: none;
+    display: inline-block;
+    transition: color 0.2s ease;
+}
+
+.products-comparison-table thead th a:hover {
+    color: #0284C7;
+    text-decoration: underline;
+}
+
+.products-comparison-table thead th .matrix-col-sub {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: #64748B;
+    margin-top: 0.15rem;
+}
+
+.products-comparison-table tbody th,
+.products-comparison-table tbody td {
+    padding: 0.9rem 0.75rem;
+    font-size: 0.86rem;
+    line-height: 1.45;
+    color: #1E293B;
+    border-bottom: 1px solid #E2E8F0;
+    vertical-align: middle;
+    background: #FFFFFF;
+}
+
+.products-comparison-table thead th:first-child,
+.products-comparison-table tbody th:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    min-width: 195px;
+    text-align: left;
+    padding-left: 1.15rem;
+    box-shadow: 2px 0 8px -4px rgba(15, 23, 42, 0.12);
+}
+
+.products-comparison-table thead th:first-child {
+    z-index: 3;
+    background: #E2E8F0 !important;
+}
+
+.products-comparison-table tbody tr:hover th,
+.products-comparison-table tbody tr:hover td {
+    background: #F8FAFC;
+}
+
+.products-comparison-table tbody tr:last-child th,
+.products-comparison-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.products-comparison-table .matrix-output-val {
+    color: #0369A1;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.products-comparison-table .matrix-flagship-col {
+    background: rgba(2, 132, 199, 0.045);
+}
+
+.products-comparison-table thead th.matrix-flagship-col {
+    background: #E0F2FE !important;
+}
+
+.products-comparison-table tbody tr:hover td.matrix-flagship-col {
+    background: rgba(2, 132, 199, 0.09);
+}
+
+@media (max-width: 767.98px) {
+    .products-comparison-table {
+        min-width: 960px;
+    }
+
+    .products-comparison-table thead th:first-child,
+    .products-comparison-table tbody th:first-child {
+        min-width: 150px;
+        padding-left: 0.85rem;
+        font-size: 0.8rem;
+    }
+
+    .products-comparison-table tbody td {
+        padding: 0.75rem 0.65rem;
+        font-size: 0.8rem;
+    }
+}
