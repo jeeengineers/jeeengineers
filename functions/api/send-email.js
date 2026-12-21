@@ -247,7 +247,7 @@ export async function onRequestPost(context) {
                 <p class="intro-p">If you need immediate assistance or wish to speak to an expert immediately, please feel free to call or WhatsApp us:</p>
 
                 <div class="cta-section">
-                  <a href="https://wa.me/919327491268" class="btn-whatsapp">Call / WhatsApp (+91 9327491268)</a>
+                  <a href="https://wa.me/919327491268?" class="btn-whatsapp">Call / WhatsApp (+91 9327491268)</a>
                 </div>
 
                 <div class="signoff">

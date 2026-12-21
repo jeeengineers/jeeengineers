@@ -1555,6 +1555,22 @@ li {
     display: none !important;
 }
 
+.blog-grid-item[hidden] {
+    display: none !important;
+}
+
+.blog-card-img {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.blog-badge {
+    background-color: #0284C7 !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
 /* Legacy Model Switcher Bar on older product pages */
 .legacy-model-switcher {
     background: #FFFFFF;
