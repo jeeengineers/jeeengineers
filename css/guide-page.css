@@ -318,6 +318,10 @@
     -webkit-text-fill-color: #0369A1;
 }
 
+.jee-guide-page .badge {
+    -webkit-text-fill-color: #FFFFFF;
+}
+
 .jee-guide-page .guide-faq-item .accordion-body {
     padding: 1.15rem 1.25rem 1.25rem !important;
     color: #475569;
