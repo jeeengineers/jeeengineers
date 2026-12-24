@@ -63,7 +63,8 @@ class StaticSiteSearch {
       { path: 'maintenance-tips-for-brick-making-machines', title: 'Essential Maintenance Tips for Brick Machines', category: 'Maintenance', description: 'Daily lubrication, hydraulic oil checks, sensor calibration, and mould care.' },
       { path: 'troubleshooting-fly-ash-brick-machines', title: 'Troubleshooting Fly Ash Brick Machines', category: 'Troubleshooting', description: 'Fixing brick cracking, low compressive strength, hydraulic cylinder leaks, and feeder jams.' },
       { path: 'troubleshooting-brick-making-machines', title: 'General Machine Troubleshooting Guide', category: 'Troubleshooting', description: 'Diagnosing electrical, mechanical, and hydraulic faults in brick making plants.' },
-      { path: 'innovations-in-brick-making-technology', title: 'Innovations in Brick Making Technology', category: 'Innovation', description: 'PLC automation, auto-stacking robots, and smart sensors in modern brick plants.' }
+      { path: 'innovations-in-brick-making-technology', title: 'Innovations in Brick Making Technology', category: 'Innovation', description: 'PLC automation, auto-stacking robots, and smart sensors in modern brick plants.' },
+      { path: 'cold-setting-fly-ash-brick-technology', title: 'Cold Setting Fly Ash Brick Technology in India (2027 Guide)', category: 'Technology', description: 'Comprehensive guide to cold setting fly ash brick technology, curing, strength, and benefits in India.' }
     ];
   }
 

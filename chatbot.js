@@ -80,7 +80,8 @@ document.addEventListener('DOMContentLoaded', function () {
             { title: "What is Fly Ash Bricks", url: "what-is-fly-ash-bricks" },
             { title: "How Fly Ash Bricks Are Made", url: "how-fly-ash-bricks-are-made" },
             { title: "Fly Ash Bricks vs Red Bricks", url: "fly-ash-bricks-vs-red-bricks" },
-            { title: "Sustainable Construction with Fly Ash Bricks", url: "sustainable-construction-with-fly-ash-bricks" }
+            { title: "Sustainable Construction with Fly Ash Bricks", url: "sustainable-construction-with-fly-ash-bricks" },
+            { title: "Cold Setting Fly Ash Brick Technology (2027 Guide)", url: "cold-setting-fly-ash-brick-technology" }
         ],
         "working principle": [
             { title: "Fly Ash Brick Machine Working Principle", url: "fly-ash-bricks-machine-making-principle" },
